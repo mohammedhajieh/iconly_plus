@@ -1,3 +1,10 @@
+## 1.0.7
+
+* **BREAKING CHANGE:** Renamed all `snake_case` icon properties to `lowerCamelCase` to adhere to Dart best practices (e.g., `add_user` is now `addUser`).
+* Added `IconlyPlus` as an all-in-one wrapper for all icon styles.
+* Created `IconlyPlus.light()`, `IconlyPlus.bold()`, `IconlyPlus.broken()` constructors for easy access to each icon set.
+* Resolved all linter warnings and improved code quality.
+
 ## 1.0.6
 
 * Bug fixes and performance improvements.

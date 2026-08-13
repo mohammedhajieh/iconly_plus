@@ -11,73 +11,73 @@ class IconlyBold {
   static const IconData activity = IconData(0xe900, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The add user icon.
-  static const IconData add_user = IconData(0xe901, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData addUser = IconData(0xe901, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow down icon.
-  static const IconData arrow_down = IconData(0xe902, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowDown = IconData(0xe902, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow down 2 icon.
-  static const IconData arrow_down_2 = IconData(0xe903, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowDown2 = IconData(0xe903, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow down 3 icon.
-  static const IconData arrow_down_3 = IconData(0xe904, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowDown3 = IconData(0xe904, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow down circle icon.
-  static const IconData arrow_down_circle = IconData(0xe905, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowDownCircle = IconData(0xe905, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow down square icon.
-  static const IconData arrow_down_square = IconData(0xe906, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowDownSquare = IconData(0xe906, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow left icon.
-  static const IconData arrow_left = IconData(0xe907, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowLeft = IconData(0xe907, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow left 2 icon.
-  static const IconData arrow_left_2 = IconData(0xe908, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowLeft2 = IconData(0xe908, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow left 3 icon.
-  static const IconData arrow_left_3 = IconData(0xe909, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowLeft3 = IconData(0xe909, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow left circle icon.
-  static const IconData arrow_left_circle = IconData(0xe90a, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowLeftCircle = IconData(0xe90a, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow left square icon.
-  static const IconData arrow_left_square = IconData(0xe90b, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowLeftSquare = IconData(0xe90b, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow right icon.
-  static const IconData arrow_right = IconData(0xe90c, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowRight = IconData(0xe90c, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow right 2 icon.
-  static const IconData arrow_right_2 = IconData(0xe90d, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowRight2 = IconData(0xe90d, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow right 3 icon.
-  static const IconData arrow_right_3 = IconData(0xe90e, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowRight3 = IconData(0xe90e, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow right circle icon.
-  static const IconData arrow_right_circle = IconData(0xe90f, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowRightCircle = IconData(0xe90f, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow right square icon.
-  static const IconData arrow_right_square = IconData(0xe910, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowRightSquare = IconData(0xe910, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow up icon.
-  static const IconData arrow_up = IconData(0xe911, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowUp = IconData(0xe911, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow up 2 icon.
-  static const IconData arrow_up_2 = IconData(0xe912, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowUp2 = IconData(0xe912, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow up 3 icon.
-  static const IconData arrow_up_3 = IconData(0xe913, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowUp3 = IconData(0xe913, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow up circle icon.
-  static const IconData arrow_up_circle = IconData(0xe914, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowUpCircle = IconData(0xe914, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The arrow up square icon.
-  static const IconData arrow_up_square = IconData(0xe915, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData arrowUpSquare = IconData(0xe915, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The bag icon.
   static const IconData bag = IconData(0xe916, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The bag 2 icon.
-  static const IconData bag_2 = IconData(0xe917, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData bag2 = IconData(0xe917, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The bookmark icon.
   static const IconData bookmark = IconData(0xe918, fontFamily: _fontFamily, fontPackage: packageName);
@@ -92,10 +92,10 @@ class IconlyBold {
   static const IconData call = IconData(0xe91b, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The call missed icon.
-  static const IconData call_missed = IconData(0xe91c, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData callMissed = IconData(0xe91c, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The call silent icon.
-  static const IconData call_silent = IconData(0xe91d, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData callSilent = IconData(0xe91d, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The calling icon.
   static const IconData calling = IconData(0xe91e, fontFamily: _fontFamily, fontPackage: packageName);
@@ -113,7 +113,7 @@ class IconlyBold {
   static const IconData chat = IconData(0xe922, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The close square icon.
-  static const IconData close_square = IconData(0xe923, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData closeSquare = IconData(0xe923, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The danger icon.
   static const IconData danger = IconData(0xe924, fontFamily: _fontFamily, fontPackage: packageName);
@@ -143,7 +143,7 @@ class IconlyBold {
   static const IconData filter = IconData(0xe92c, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The filter 2 icon.
-  static const IconData filter_2 = IconData(0xe92d, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData filter2 = IconData(0xe92d, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The folder icon.
   static const IconData folder = IconData(0xe92e, fontFamily: _fontFamily, fontPackage: packageName);
@@ -167,13 +167,13 @@ class IconlyBold {
   static const IconData image = IconData(0xe934, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The image 2 icon.
-  static const IconData image_2 = IconData(0xe935, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData image2 = IconData(0xe935, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The info circle icon.
-  static const IconData info_circle = IconData(0xe936, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData infoCircle = IconData(0xe936, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The info square icon.
-  static const IconData info_square = IconData(0xe937, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData infoSquare = IconData(0xe937, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The location icon.
   static const IconData location = IconData(0xe938, fontFamily: _fontFamily, fontPackage: packageName);
@@ -191,10 +191,10 @@ class IconlyBold {
   static const IconData message = IconData(0xe93c, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The more circle icon.
-  static const IconData more_circle = IconData(0xe93d, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData moreCircle = IconData(0xe93d, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The more square icon.
-  static const IconData more_square = IconData(0xe93e, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData moreSquare = IconData(0xe93e, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The notification icon.
   static const IconData notification = IconData(0xe93f, fontFamily: _fontFamily, fontPackage: packageName);
@@ -203,19 +203,19 @@ class IconlyBold {
   static const IconData paper = IconData(0xe940, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The paper download icon.
-  static const IconData paper_download = IconData(0xe941, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData paperDownload = IconData(0xe941, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The paper fail icon.
-  static const IconData paper_fail = IconData(0xe942, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData paperFail = IconData(0xe942, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The paper negative icon.
-  static const IconData paper_negative = IconData(0xe943, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData paperNegative = IconData(0xe943, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The paper plus icon.
-  static const IconData paper_plus = IconData(0xe944, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData paperPlus = IconData(0xe944, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The paper upload icon.
-  static const IconData paper_upload = IconData(0xe945, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData paperUpload = IconData(0xe945, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The password icon.
   static const IconData password = IconData(0xe946, fontFamily: _fontFamily, fontPackage: packageName);
@@ -242,10 +242,10 @@ class IconlyBold {
   static const IconData setting = IconData(0xe94d, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The shield done icon.
-  static const IconData shield_done = IconData(0xe94e, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData shieldDone = IconData(0xe94e, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The shield fail icon.
-  static const IconData shield_fail = IconData(0xe94f, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData shieldFail = IconData(0xe94f, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The show icon.
   static const IconData show = IconData(0xe950, fontFamily: _fontFamily, fontPackage: packageName);
@@ -257,19 +257,19 @@ class IconlyBold {
   static const IconData swap = IconData(0xe952, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The tick square icon.
-  static const IconData tick_square = IconData(0xe953, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData tickSquare = IconData(0xe953, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The ticket icon.
   static const IconData ticket = IconData(0xe954, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The ticket star icon.
-  static const IconData ticket_star = IconData(0xe955, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData ticketStar = IconData(0xe955, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The time circle icon.
-  static const IconData time_circle = IconData(0xe956, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData timeCircle = IconData(0xe956, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The time square icon.
-  static const IconData time_square = IconData(0xe957, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData timeSquare = IconData(0xe957, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The unlock icon.
   static const IconData unlock = IconData(0xe958, fontFamily: _fontFamily, fontPackage: packageName);
@@ -278,10 +278,10 @@ class IconlyBold {
   static const IconData upload = IconData(0xe959, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The user 2 icon.
-  static const IconData user_2 = IconData(0xe95a, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData user2 = IconData(0xe95a, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The user 3 icon.
-  static const IconData user_3 = IconData(0xe95b, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData user3 = IconData(0xe95b, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The video icon.
   static const IconData video = IconData(0xe95c, fontFamily: _fontFamily, fontPackage: packageName);
@@ -290,16 +290,16 @@ class IconlyBold {
   static const IconData voice = IconData(0xe95d, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The voice 2 icon.
-  static const IconData voice_2 = IconData(0xe95e, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData voice2 = IconData(0xe95e, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The volume down icon.
-  static const IconData volume_down = IconData(0xe95f, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData volumeDown = IconData(0xe95f, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The volume off icon.
-  static const IconData volume_off = IconData(0xe960, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData volumeOff = IconData(0xe960, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The volume up icon.
-  static const IconData volume_up = IconData(0xe961, fontFamily: _fontFamily, fontPackage: packageName);
+  static const IconData volumeUp = IconData(0xe961, fontFamily: _fontFamily, fontPackage: packageName);
 
   /// The wallet icon.
   static const IconData wallet = IconData(0xe962, fontFamily: _fontFamily, fontPackage: packageName);

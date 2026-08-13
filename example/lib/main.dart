@@ -73,7 +73,7 @@ class _HomePageState extends State<HomePage> {
         },
         label: const Row(
           children: [
-            Icon(IconlyBroken.paper_plus),
+            Icon(IconlyBroken.paperPlus),
             SizedBox(width: 4),
             Text('Copy'),
           ],
