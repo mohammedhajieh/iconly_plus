@@ -1,6 +1,6 @@
 name: iconly_plus
-description: A modified version of Iconly pack to support newer Dart and Flutter version updates.
-version: 1.0.7
+description: A modern Flutter icon library with 150 original Iconly Plus designs across Light, Bold, and Broken styles, alongside the classic Iconly collection.
+version: 1.1.0
 repository: https://github.com/mohammedhajieh/iconly_plus
 
 environment:

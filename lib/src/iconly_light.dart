@@ -306,4 +306,356 @@ class IconlyLight {
 
   /// The work icon.
   static const IconData work = IconData(0xe963, fontFamily: _fontFamily, fontPackage: packageName);
+
+
+  // Iconly Plus original extension (v1.1.0).
+  /// The menu icon.
+  static const IconData menu = IconData(
+    0xe964,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The close icon.
+  static const IconData close = IconData(
+    0xe965,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The minus icon.
+  static const IconData minus = IconData(
+    0xe966,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The check icon.
+  static const IconData check = IconData(
+    0xe967,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The refresh icon.
+  static const IconData refresh = IconData(
+    0xe968,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The copy icon.
+  static const IconData copy = IconData(
+    0xe969,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The share icon.
+  static const IconData share = IconData(
+    0xe96a,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The link icon.
+  static const IconData link = IconData(
+    0xe96b,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The language icon.
+  static const IconData language = IconData(
+    0xe96c,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The more vertical icon.
+  static const IconData moreVertical = IconData(
+    0xe96d,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The wifi icon.
+  static const IconData wifi = IconData(
+    0xe96e,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The wifi off icon.
+  static const IconData wifiOff = IconData(
+    0xe96f,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The bluetooth icon.
+  static const IconData bluetooth = IconData(
+    0xe970,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The qr code icon.
+  static const IconData qrCode = IconData(
+    0xe971,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The fingerprint icon.
+  static const IconData fingerprint = IconData(
+    0xe972,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The mobile icon.
+  static const IconData mobile = IconData(
+    0xe973,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The laptop icon.
+  static const IconData laptop = IconData(
+    0xe974,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The battery icon.
+  static const IconData battery = IconData(
+    0xe975,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The cloud icon.
+  static const IconData cloud = IconData(
+    0xe976,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The code icon.
+  static const IconData code = IconData(
+    0xe977,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The credit card icon.
+  static const IconData creditCard = IconData(
+    0xe978,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The cash icon.
+  static const IconData cash = IconData(
+    0xe979,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The delivery icon.
+  static const IconData delivery = IconData(
+    0xe97a,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The package icon.
+  static const IconData package = IconData(
+    0xe97b,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The store icon.
+  static const IconData store = IconData(
+    0xe97c,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The receipt icon.
+  static const IconData receipt = IconData(
+    0xe97d,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The gift icon.
+  static const IconData gift = IconData(
+    0xe97e,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The barcode icon.
+  static const IconData barcode = IconData(
+    0xe97f,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The cart add icon.
+  static const IconData cartAdd = IconData(
+    0xe980,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The coins icon.
+  static const IconData coins = IconData(
+    0xe981,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The map icon.
+  static const IconData map = IconData(
+    0xe982,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The navigation icon.
+  static const IconData navigation = IconData(
+    0xe983,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The gps icon.
+  static const IconData gps = IconData(
+    0xe984,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The car icon.
+  static const IconData car = IconData(
+    0xe985,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The airplane icon.
+  static const IconData airplane = IconData(
+    0xe986,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The bus icon.
+  static const IconData bus = IconData(
+    0xe987,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The bicycle icon.
+  static const IconData bicycle = IconData(
+    0xe988,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The fuel icon.
+  static const IconData fuel = IconData(
+    0xe989,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The route icon.
+  static const IconData route = IconData(
+    0xe98a,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The compass icon.
+  static const IconData compass = IconData(
+    0xe98b,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The sun icon.
+  static const IconData sun = IconData(
+    0xe98c,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The moon icon.
+  static const IconData moon = IconData(
+    0xe98d,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The support icon.
+  static const IconData support = IconData(
+    0xe98e,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The robot icon.
+  static const IconData robot = IconData(
+    0xe98f,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The ai icon.
+  static const IconData ai = IconData(
+    0xe990,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The trophy icon.
+  static const IconData trophy = IconData(
+    0xe991,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The medal icon.
+  static const IconData medal = IconData(
+    0xe992,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The ball icon.
+  static const IconData ball = IconData(
+    0xe993,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The building icon.
+  static const IconData building = IconData(
+    0xe994,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The users icon.
+  static const IconData users = IconData(
+    0xe995,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
 }
