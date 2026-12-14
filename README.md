@@ -62,7 +62,7 @@ class MyWidget extends StatelessWidget {
 
 ## What's new in 1.1.0
 
-**50 original icon concepts · 150 new designs · 450 icon/style combinations.**
+**61 new icon concepts · 183 new designs · 483 icon/style combinations.**
 
 | Essential | Technology | Commerce | Navigation | Everyday |
 | --- | --- | --- | --- | --- |
@@ -76,6 +76,18 @@ class MyWidget extends StatelessWidget {
 | `link` | `battery` | `barcode` | `fuel` | `ball` |
 | `language` | `cloud` | `cartAdd` | `route` | `building` |
 | `moreVertical` | `code` | `coins` | `compass` | `users` |
+
+### Social media & biometrics
+
+Instagram, Facebook, X, Snapchat, YouTube, TikTok, WhatsApp, Telegram, LinkedIn, Discord, and face recognition (Face ID).
+
+```dart
+const Icon(IconlyLight.instagram);
+const Icon(IconlyBold.whatsapp);
+const Icon(IconlyBroken.faceId);
+```
+
+Brand icons are independently drawn, monochrome representations for identification, not official brand asset files. Brand names and trademarks remain the property of their respective owners. Follow each brand's usage guidelines; inclusion does not imply affiliation or endorsement.
 
 All new icons are available in `IconlyLight`, `IconlyBold` and `IconlyBroken`.
 
