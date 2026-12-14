@@ -15,11 +15,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 1513fdbd8d303645c455e099bac2f5f44a4e24b0
+          ref: 4d8caf8dd88997136eaa85508f525e8202134003
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
       - run: flutter --version
+      - name: Verify Dart formatting
+        run: dart format --output=none --set-exit-if-changed lib
       - run: dart pub global activate pana
       - name: Calculate Pub Points without publishing
         run: dart pub global run pana --flutter-sdk "$(dirname "$(dirname "$(command -v flutter)")")" .
