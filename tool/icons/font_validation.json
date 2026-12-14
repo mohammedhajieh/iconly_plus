@@ -3,13 +3,16 @@
     "oldGlyphs": 104,
     "newGlyphs": 154,
     "oldMappings": 103,
-    "newMappings": 153,
-    "bytes": 105000,
+    "newMappings": 154,
+    "bytes": 105020,
     "legacyGlyfBytes": 29056,
     "maxPoints": 877,
     "missingLegacy": [
       "e915"
-    ]
+    ],
+    "restoredAliases": {
+      "e915": "1f405"
+    }
   },
   "Bold": {
     "oldGlyphs": 104,
