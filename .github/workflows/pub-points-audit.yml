@@ -20,11 +20,23 @@ jobs:
         with:
           channel: stable
       - run: flutter --version
-      - run: flutter pub get
-      - name: Verify committed Dart formatting
-        run: dart format --output=none --set-exit-if-changed lib
       - name: Validate clean publish archive without uploading
-        run: flutter pub publish --dry-run
+        run: |
+          git diff --exit-code
+          flutter pub publish --dry-run
+      - run: flutter pub get
+        if: always()
+      - name: Verify committed Dart formatting
+        if: always()
+        run: dart format --output=none --set-exit-if-changed lib
+      - name: Restore Flutter-generated analyzer configuration changes in audit checkout only
+        if: always()
+        run: |
+          git diff -- analysis_options.yaml example/analysis_options.yaml
+          git restore -- analysis_options.yaml example/analysis_options.yaml
+          git diff --exit-code
       - run: dart pub global activate pana
+        if: always()
       - name: Calculate Pub Points without publishing
+        if: always()
         run: dart pub global run pana --flutter-sdk "$(dirname "$(dirname "$(command -v flutter)")")" .
