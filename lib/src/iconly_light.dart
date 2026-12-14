@@ -707,7 +707,6 @@ class IconlyLight {
     fontPackage: packageName,
   );
 
-
   // Iconly Plus original extension (v1.1.0).
   /// The menu icon.
   static const IconData menu = IconData(
@@ -1058,7 +1057,6 @@ class IconlyLight {
     fontFamily: _fontFamily,
     fontPackage: packageName,
   );
-
 
   // Social media and face recognition.
   /// The instagram icon.
