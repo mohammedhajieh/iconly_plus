@@ -9,7 +9,7 @@
 
 **One icon library. Three signature styles. Endless ways to build.**
 
-*From Jordan, with love. 🇯🇴*
+*Proudly developed in Jordan 🇯🇴*
 
 [![Pub Version](https://img.shields.io/pub/v/iconly_plus)](https://pub.dev/packages/iconly_plus)
 [![Pub Points](https://img.shields.io/pub/points/iconly_plus)](https://pub.dev/packages/iconly_plus/score)
