@@ -753,6 +753,61 @@ final lightIcons = <IconlyDetail>[
     title: 'users',
     iconData: IconlyLight.users,
   ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'instagram',
+    iconData: IconlyLight.instagram,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'facebook',
+    iconData: IconlyLight.facebook,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'x',
+    iconData: IconlyLight.x,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'snapchat',
+    iconData: IconlyLight.snapchat,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'youtube',
+    iconData: IconlyLight.youtube,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'tiktok',
+    iconData: IconlyLight.tiktok,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'whatsapp',
+    iconData: IconlyLight.whatsapp,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'telegram',
+    iconData: IconlyLight.telegram,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'linkedin',
+    iconData: IconlyLight.linkedin,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'discord',
+    iconData: IconlyLight.discord,
+  ),
+  IconlyDetail(
+    type: 'IconlyLight',
+    title: 'faceId',
+    iconData: IconlyLight.faceId,
+  ),
 ];
 
 final brokenIcons = <IconlyDetail>[
@@ -1506,6 +1561,61 @@ final brokenIcons = <IconlyDetail>[
     title: 'users',
     iconData: IconlyBroken.users,
   ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'instagram',
+    iconData: IconlyBroken.instagram,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'facebook',
+    iconData: IconlyBroken.facebook,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'x',
+    iconData: IconlyBroken.x,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'snapchat',
+    iconData: IconlyBroken.snapchat,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'youtube',
+    iconData: IconlyBroken.youtube,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'tiktok',
+    iconData: IconlyBroken.tiktok,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'whatsapp',
+    iconData: IconlyBroken.whatsapp,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'telegram',
+    iconData: IconlyBroken.telegram,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'linkedin',
+    iconData: IconlyBroken.linkedin,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'discord',
+    iconData: IconlyBroken.discord,
+  ),
+  IconlyDetail(
+    type: 'IconlyBroken',
+    title: 'faceId',
+    iconData: IconlyBroken.faceId,
+  ),
 ];
 
 final boldIcons = <IconlyDetail>[
@@ -2258,6 +2368,61 @@ final boldIcons = <IconlyDetail>[
     type: 'IconlyBold',
     title: 'users',
     iconData: IconlyBold.users,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'instagram',
+    iconData: IconlyBold.instagram,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'facebook',
+    iconData: IconlyBold.facebook,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'x',
+    iconData: IconlyBold.x,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'snapchat',
+    iconData: IconlyBold.snapchat,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'youtube',
+    iconData: IconlyBold.youtube,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'tiktok',
+    iconData: IconlyBold.tiktok,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'whatsapp',
+    iconData: IconlyBold.whatsapp,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'telegram',
+    iconData: IconlyBold.telegram,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'linkedin',
+    iconData: IconlyBold.linkedin,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'discord',
+    iconData: IconlyBold.discord,
+  ),
+  IconlyDetail(
+    type: 'IconlyBold',
+    title: 'faceId',
+    iconData: IconlyBold.faceId,
   ),
 ];
 

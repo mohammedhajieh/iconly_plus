@@ -658,4 +658,83 @@ class IconlyBold {
     fontFamily: _fontFamily,
     fontPackage: packageName,
   );
+
+
+  // Social media and face recognition.
+  /// The instagram icon.
+  static const IconData instagram = IconData(
+    0xe996,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The facebook icon.
+  static const IconData facebook = IconData(
+    0xe997,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The x icon.
+  static const IconData x = IconData(
+    0xe998,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The snapchat icon.
+  static const IconData snapchat = IconData(
+    0xe999,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The youtube icon.
+  static const IconData youtube = IconData(
+    0xe99a,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The tiktok icon.
+  static const IconData tiktok = IconData(
+    0xe99b,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The whatsapp icon.
+  static const IconData whatsapp = IconData(
+    0xe99c,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The telegram icon.
+  static const IconData telegram = IconData(
+    0xe99d,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The linkedin icon.
+  static const IconData linkedin = IconData(
+    0xe99e,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The discord icon.
+  static const IconData discord = IconData(
+    0xe99f,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
+
+  /// The face recognition icon.
+  static const IconData faceId = IconData(
+    0xe9a0,
+    fontFamily: _fontFamily,
+    fontPackage: packageName,
+  );
 }

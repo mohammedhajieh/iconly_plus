@@ -470,6 +470,39 @@ final class IconlyLightStyle {
 
   /// The users icon.
   IconData get users => IconlyLight.users;
+
+  /// The instagram icon.
+  IconData get instagram => IconlyLight.instagram;
+
+  /// The facebook icon.
+  IconData get facebook => IconlyLight.facebook;
+
+  /// The x icon.
+  IconData get x => IconlyLight.x;
+
+  /// The snapchat icon.
+  IconData get snapchat => IconlyLight.snapchat;
+
+  /// The youtube icon.
+  IconData get youtube => IconlyLight.youtube;
+
+  /// The tiktok icon.
+  IconData get tiktok => IconlyLight.tiktok;
+
+  /// The whatsapp icon.
+  IconData get whatsapp => IconlyLight.whatsapp;
+
+  /// The telegram icon.
+  IconData get telegram => IconlyLight.telegram;
+
+  /// The linkedin icon.
+  IconData get linkedin => IconlyLight.linkedin;
+
+  /// The discord icon.
+  IconData get discord => IconlyLight.discord;
+
+  /// The face recognition icon.
+  IconData get faceId => IconlyLight.faceId;
 }
 
 /// Typed bold icon accessors.
@@ -925,6 +958,39 @@ final class IconlyBoldStyle {
 
   /// The users icon.
   IconData get users => IconlyBold.users;
+
+  /// The instagram icon.
+  IconData get instagram => IconlyBold.instagram;
+
+  /// The facebook icon.
+  IconData get facebook => IconlyBold.facebook;
+
+  /// The x icon.
+  IconData get x => IconlyBold.x;
+
+  /// The snapchat icon.
+  IconData get snapchat => IconlyBold.snapchat;
+
+  /// The youtube icon.
+  IconData get youtube => IconlyBold.youtube;
+
+  /// The tiktok icon.
+  IconData get tiktok => IconlyBold.tiktok;
+
+  /// The whatsapp icon.
+  IconData get whatsapp => IconlyBold.whatsapp;
+
+  /// The telegram icon.
+  IconData get telegram => IconlyBold.telegram;
+
+  /// The linkedin icon.
+  IconData get linkedin => IconlyBold.linkedin;
+
+  /// The discord icon.
+  IconData get discord => IconlyBold.discord;
+
+  /// The face recognition icon.
+  IconData get faceId => IconlyBold.faceId;
 }
 
 /// Typed broken icon accessors.
@@ -1380,4 +1446,37 @@ final class IconlyBrokenStyle {
 
   /// The users icon.
   IconData get users => IconlyBroken.users;
+
+  /// The instagram icon.
+  IconData get instagram => IconlyBroken.instagram;
+
+  /// The facebook icon.
+  IconData get facebook => IconlyBroken.facebook;
+
+  /// The x icon.
+  IconData get x => IconlyBroken.x;
+
+  /// The snapchat icon.
+  IconData get snapchat => IconlyBroken.snapchat;
+
+  /// The youtube icon.
+  IconData get youtube => IconlyBroken.youtube;
+
+  /// The tiktok icon.
+  IconData get tiktok => IconlyBroken.tiktok;
+
+  /// The whatsapp icon.
+  IconData get whatsapp => IconlyBroken.whatsapp;
+
+  /// The telegram icon.
+  IconData get telegram => IconlyBroken.telegram;
+
+  /// The linkedin icon.
+  IconData get linkedin => IconlyBroken.linkedin;
+
+  /// The discord icon.
+  IconData get discord => IconlyBroken.discord;
+
+  /// The face recognition icon.
+  IconData get faceId => IconlyBroken.faceId;
 }

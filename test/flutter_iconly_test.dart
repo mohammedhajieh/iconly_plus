@@ -58,6 +58,17 @@ void main() {
       IconlyLight.ball,
       IconlyLight.building,
       IconlyLight.users,
+      IconlyLight.instagram,
+      IconlyLight.facebook,
+      IconlyLight.x,
+      IconlyLight.snapchat,
+      IconlyLight.youtube,
+      IconlyLight.tiktok,
+      IconlyLight.whatsapp,
+      IconlyLight.telegram,
+      IconlyLight.linkedin,
+      IconlyLight.discord,
+      IconlyLight.faceId,
     ],
     'IconlyBold': const <IconData>[
       IconlyBold.menu,
@@ -110,6 +121,17 @@ void main() {
       IconlyBold.ball,
       IconlyBold.building,
       IconlyBold.users,
+      IconlyBold.instagram,
+      IconlyBold.facebook,
+      IconlyBold.x,
+      IconlyBold.snapchat,
+      IconlyBold.youtube,
+      IconlyBold.tiktok,
+      IconlyBold.whatsapp,
+      IconlyBold.telegram,
+      IconlyBold.linkedin,
+      IconlyBold.discord,
+      IconlyBold.faceId,
     ],
     'IconlyBroken': const <IconData>[
       IconlyBroken.menu,
@@ -162,13 +184,24 @@ void main() {
       IconlyBroken.ball,
       IconlyBroken.building,
       IconlyBroken.users,
+      IconlyBroken.instagram,
+      IconlyBroken.facebook,
+      IconlyBroken.x,
+      IconlyBroken.snapchat,
+      IconlyBroken.youtube,
+      IconlyBroken.tiktok,
+      IconlyBroken.whatsapp,
+      IconlyBroken.telegram,
+      IconlyBroken.linkedin,
+      IconlyBroken.discord,
+      IconlyBroken.faceId,
     ],
   };
 
   for (final entry in styles.entries) {
-    test('${entry.key}: 50 new icons have real font glyphs', () {
+    test('${entry.key}: 61 new icons have real font glyphs', () {
       final font = _Font(File('fonts/${entry.key}.ttf').readAsBytesSync());
-      expect(entry.value, hasLength(50));
+      expect(entry.value, hasLength(61));
       for (var i = 0; i < entry.value.length; i++) {
         final icon = entry.value[i];
         expect(icon.codePoint, 0xe964 + i);
@@ -193,7 +226,11 @@ void main() {
     expect(IconlyPlus.bold().creditCard, IconlyBold.creditCard);
     expect(IconlyPlus.broken().qrCode, IconlyBroken.qrCode);
     expect(IconlyPlus.light().heart, IconlyLight.heart);
-    expect(IconlyLight.arrowUpSquare.codePoint, 0xe915);
+    // Preserve the original non-BMP public codepoint; U+E915 is an alias.
+    expect(IconlyLight.arrowUpSquare.codePoint, 0x1f405);
+    expect(IconlyPlus.light().instagram, IconlyLight.instagram);
+    expect(IconlyPlus.bold().facebook, IconlyBold.facebook);
+    expect(IconlyPlus.broken().faceId, IconlyBroken.faceId);
   });
 }
 
