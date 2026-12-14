@@ -7,7 +7,7 @@
 
 # Iconly Plus
 
-**Beautiful icons. Three signature styles. Built for Flutter.**
+**One icon library. Three signature styles. Endless ways to build.**
 
 [![Pub Version](https://img.shields.io/pub/v/iconly_plus)](https://pub.dev/packages/iconly_plus)
 [![Pub Points](https://img.shields.io/pub/points/iconly_plus)](https://pub.dev/packages/iconly_plus/score)
@@ -15,7 +15,12 @@
 [![Flutter CI](https://github.com/mohammedhajieh/iconly_plus/actions/workflows/flutter-ci.yml/badge.svg?branch=main)](https://github.com/mohammedhajieh/iconly_plus/actions/workflows/flutter-ci.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/mohammedhajieh/iconly_plus)](https://github.com/mohammedhajieh/iconly_plus/stargazers)
 
-**483 icon designs • Light, Bold & Broken • Zero external runtime dependencies**
+[![483 designs](https://img.shields.io/badge/483-icon%20designs-087ba1?style=flat-square)](#icon-preview)
+[![183 new designs](https://img.shields.io/badge/183-new%20designs-087ba1?style=flat-square)](#whats-new-in-110)
+[![3 styles](https://img.shields.io/badge/3-signature%20styles-087ba1?style=flat-square)](#usage)
+[![Zero dependencies](https://img.shields.io/badge/0-external%20runtime%20dependencies-087ba1?style=flat-square)](#why-iconly-plus)
+
+**Light · Bold · Broken — designed for the Flutter community.**
 
 [Pub.dev](https://pub.dev/packages/iconly_plus) · [Icon preview](#icon-preview) · [Getting started](#getting-started) · [Changelog](https://github.com/mohammedhajieh/iconly_plus/blob/main/CHANGELOG.md)
 
@@ -34,17 +39,22 @@ Iconly Plus brings the classic Iconly collection together with new, independentl
 - Expanded searchable example gallery, font regression tests, and automated Flutter checks.
 - Existing icon constants and working codepoints retained; no new runtime dependencies.
 
-> The main branch contains the 1.1.0 source. The Pub.dev version badge reflects the currently published release.
+> The examples below target version 1.1.0. The Pub.dev badge shows the currently published version.
 
 ## Icon preview
 
 <div align="center">
-  <a href="https://github.com/mohammedhajieh/iconly_plus/blob/main/tool/icons/preview.svg">
-    <img src="https://raw.githubusercontent.com/mohammedhajieh/iconly_plus/main/tool/icons/preview.svg" width="100%" alt="Preview of 61 new icons in Light, Bold and Broken styles">
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammedhajieh/iconly_plus/main/assets/image/showcase_dark.svg">
+    <img src="https://raw.githubusercontent.com/mohammedhajieh/iconly_plus/main/assets/image/showcase_light.svg" width="100%" alt="Actual Iconly Plus samples in Light, Bold and Broken, including all ten social media icons">
+  </picture>
 </div>
 
-[Open the full-size preview of all 183 new designs](https://github.com/mohammedhajieh/iconly_plus/blob/main/tool/icons/preview.svg).
+<div align="center">
+
+**[Explore all 183 new designs →](https://github.com/mohammedhajieh/iconly_plus/blob/main/tool/icons/preview.svg)**
+
+</div>
 
 ## Why Iconly Plus?
 
@@ -65,7 +75,7 @@ Add the published package:
 flutter pub add iconly_plus
 ```
 
-Or, once version 1.1.0 is published, pin that version range in your `pubspec.yaml`:
+Or specify the version in your `pubspec.yaml` (when 1.1.0 is available on Pub.dev):
 
 ```yaml
 dependencies:
@@ -199,7 +209,9 @@ The social media icons are independently drawn monochrome representations, not o
 
 <div align="center">
 
-If Iconly Plus helps your project, consider leaving a star on GitHub or a like on Pub.dev.
+**Building something with Iconly Plus?**
+
+Share your project, [suggest the next icon](https://github.com/mohammedhajieh/iconly_plus/issues/new), or support the collection with a [GitHub star](https://github.com/mohammedhajieh/iconly_plus) and a [Pub.dev like](https://pub.dev/packages/iconly_plus).
 
 **Made for the Flutter community. 💙**
 
