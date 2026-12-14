@@ -4,7 +4,7 @@ import 'package:example/widget/icon_item.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:iconly/iconly_plus.dart';
+import 'package:iconly_plus/iconly_plus.dart';
 
 void main() {
   runApp(const IconlyExampleApp());
@@ -16,7 +16,7 @@ class IconlyExampleApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Iconly Example',
+      title: 'Iconly Plus Example',
       theme: ThemeData(
         colorScheme: const ColorScheme.light(
           primary: Color(0xff4e54c8),

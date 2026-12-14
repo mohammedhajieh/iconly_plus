@@ -1,0 +1,49 @@
+{
+  "Light": {
+    "oldGlyphs": 104,
+    "newGlyphs": 165,
+    "oldMappings": 103,
+    "newMappings": 165,
+    "bytes": 73612,
+    "legacyGlyfBytes": 29056,
+    "maxPoints": 877,
+    "missingLegacy": [
+      "e915"
+    ],
+    "originalBytes": 31308,
+    "previousExtensionBytes": 65856,
+    "previousGlyphsByteIdentical": 154,
+    "extensionGlyphsMapped": 61,
+    "restoredAliases": {
+      "e915": "1f405"
+    }
+  },
+  "Bold": {
+    "oldGlyphs": 104,
+    "newGlyphs": 165,
+    "oldMappings": 103,
+    "newMappings": 164,
+    "bytes": 46832,
+    "legacyGlyfBytes": 22152,
+    "maxPoints": 426,
+    "missingLegacy": [],
+    "originalBytes": 24008,
+    "previousExtensionBytes": 43992,
+    "previousGlyphsByteIdentical": 154,
+    "extensionGlyphsMapped": 61
+  },
+  "Broken": {
+    "oldGlyphs": 104,
+    "newGlyphs": 165,
+    "oldMappings": 103,
+    "newMappings": 164,
+    "bytes": 78984,
+    "legacyGlyfBytes": 32528,
+    "maxPoints": 879,
+    "missingLegacy": [],
+    "originalBytes": 34684,
+    "previousExtensionBytes": 70896,
+    "previousGlyphsByteIdentical": 154,
+    "extensionGlyphsMapped": 61
+  }
+}

@@ -50,7 +50,7 @@ class _IconItemState extends State<IconItem> {
         : BoxDecoration(
             gradient: LinearGradient(colors: [scheme.onPrimary, Colors.grey[200]!]),
             border: Border.all(
-              color: scheme.primaryContainer.withValues(alpha: 0.3),
+              color: scheme.primaryContainer.withAlpha(77),
               width: 1.8,
             ),
             borderRadius: BorderRadius.circular(18),
