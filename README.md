@@ -1,11 +1,17 @@
 <div align="center">
 
+**🇯🇴 MADE IN JORDAN · صنع في الأردن 🇯🇴**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammedhajieh/iconly_plus/main/assets/image/iconly_plus_dark.svg">
   <img src="https://raw.githubusercontent.com/mohammedhajieh/iconly_plus/main/assets/image/iconly_plus_white.svg" width="100%" alt="Iconly Plus">
 </picture>
 
 # Iconly Plus
+
+**Proudly developed in Jordan. Built for developers worldwide.**
+
+[![Made in Jordan](https://img.shields.io/badge/Made%20in-Jordan-007A3D?style=for-the-badge&labelColor=CE1126)](#maintainer)
 
 **One icon library. Three signature styles. Endless ways to build.**
 
@@ -28,7 +34,7 @@
 
 ---
 
-Iconly Plus brings the classic Iconly collection together with new, independently drawn icons for modern Flutter applications. Use the same familiar `Icon` widget, with font-based icons that fit naturally into your UI.
+Developed and maintained in Jordan by Mohammad Al-Hajjeeh, Iconly Plus brings the classic Iconly collection together with new, independently drawn icons for modern Flutter applications. Use the same familiar `Icon` widget, with font-based icons that fit naturally into your UI.
 
 ## What's new in 1.1.0
 
@@ -213,6 +219,6 @@ The social media icons are independently drawn monochrome representations, not o
 
 Share your project, [suggest the next icon](https://github.com/mohammedhajieh/iconly_plus/issues/new), or support the collection with a [GitHub star](https://github.com/mohammedhajieh/iconly_plus) and a [Pub.dev like](https://pub.dev/packages/iconly_plus).
 
-**Made for the Flutter community. 💙**
+**Made in Jordan 🇯🇴 · Shared with the world. 💙**
 
 </div>
