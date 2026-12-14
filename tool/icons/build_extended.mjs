@@ -64,10 +64,22 @@ function buildExtension(original, designs, style){
   let cs=polys.map(p=>clean(p.map(([x,y])=>[Math.round(x*42.6666667),Math.round(960-y*42.6666667)]),true)).filter(p=>p.length>=3);
   let ps=cs.flat(),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]),b=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];
   if(!ps.length||b[0]<-100||b[2]>1124||b[1]<-160||b[3]>1024)throw Error("glyph out of bounds "+b);
-  let len=10+2*cs.length+2+5*ps.length,len2=(len+1)&~1,buf=new Uint8Array(len2),d=new DataView(buf.buffer);
+  // Encode TrueType short-vector, same-coordinate and repeat flags losslessly.
+  let flags=[],xb=[],yb=[],px=0,py=0;
+  function delta(v,bytes,shortBit,sameBit){
+   if(v===0)return sameBit;
+   if(Math.abs(v)<=255){bytes.push(Math.abs(v));return shortBit|(v>0?sameBit:0)}
+   bytes.push((v>>8)&255,v&255);return 0
+  }
+  for(let i=0;i<ps.length;i++){
+   let [x,y]=ps[i];let f=1|(i===0?0x40:0);
+   f|=delta(x-px,xb,0x02,0x10);f|=delta(y-py,yb,0x04,0x20);
+   flags.push(f);px=x;py=y
+  }
+  let packed=[];for(let i=0;i<flags.length;){let j=i+1;while(j<flags.length&&flags[j]===flags[i]&&j-i<256)j++;if(j-i>2)packed.push(flags[i]|0x08,j-i-1);else for(let k=i;k<j;k++)packed.push(flags[k]);i=j}
+  let off=12+2*cs.length,len=off+packed.length+xb.length+yb.length,buf=new Uint8Array((len+1)&~1),d=new DataView(buf.buffer);
   d.setInt16(0,cs.length);b.forEach((v,i)=>d.setInt16(2+2*i,v));let end=-1;cs.forEach((p,i)=>{end+=p.length;d.setUint16(10+2*i,end)});
-  let off=12+2*cs.length;for(let i=0;i<ps.length;i++)buf[off+i]=i===0?0x41:1;
-  let px=0,py=0;for(let i=0;i<ps.length;i++){d.setInt16(off+ps.length+2*i,ps[i][0]-px);px=ps[i][0];d.setInt16(off+3*ps.length+2*i,ps[i][1]-py);py=ps[i][1]}
+  buf.set(packed,off);buf.set(xb,off+packed.length);buf.set(yb,off+packed.length+xb.length);
   return {buf,b,points:ps.length,contours:cs.length}
  }
  const d=new DataView(original.buffer,original.byteOffset,original.byteLength),tables={};for(let i=0;i<d.getUint16(4);i++){let p=12+16*i,tag=String.fromCharCode(...original.slice(p,p+4)),o=d.getUint32(p+8),l=d.getUint32(p+12);tables[tag]=original.slice(o,o+l)}

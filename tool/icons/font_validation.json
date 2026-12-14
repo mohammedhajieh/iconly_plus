@@ -4,12 +4,16 @@
     "newGlyphs": 154,
     "oldMappings": 103,
     "newMappings": 154,
-    "bytes": 105020,
+    "bytes": 65856,
     "legacyGlyfBytes": 29056,
     "maxPoints": 877,
     "missingLegacy": [
       "e915"
     ],
+    "originalBytes": 31308,
+    "uncompressedDraftBytes": 105020,
+    "legacyGlyphsByteIdentical": 104,
+    "extensionGlyphsCoordinateVerified": 50,
     "restoredAliases": {
       "e915": "1f405"
     }
@@ -19,19 +23,27 @@
     "newGlyphs": 154,
     "oldMappings": 103,
     "newMappings": 153,
-    "bytes": 64736,
+    "bytes": 43992,
     "legacyGlyfBytes": 22152,
     "maxPoints": 426,
-    "missingLegacy": []
+    "missingLegacy": [],
+    "originalBytes": 24008,
+    "uncompressedDraftBytes": 64736,
+    "legacyGlyphsByteIdentical": 104,
+    "extensionGlyphsCoordinateVerified": 50
   },
   "Broken": {
     "oldGlyphs": 104,
     "newGlyphs": 154,
     "oldMappings": 103,
     "newMappings": 153,
-    "bytes": 111780,
+    "bytes": 70896,
     "legacyGlyfBytes": 32528,
     "maxPoints": 879,
-    "missingLegacy": []
+    "missingLegacy": [],
+    "originalBytes": 34684,
+    "uncompressedDraftBytes": 111780,
+    "legacyGlyphsByteIdentical": 104,
+    "extensionGlyphsCoordinateVerified": 50
   }
 }
