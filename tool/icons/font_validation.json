@@ -1,0 +1,34 @@
+{
+  "Light": {
+    "oldGlyphs": 104,
+    "newGlyphs": 154,
+    "oldMappings": 103,
+    "newMappings": 153,
+    "bytes": 105000,
+    "legacyGlyfBytes": 29056,
+    "maxPoints": 877,
+    "missingLegacy": [
+      "e915"
+    ]
+  },
+  "Bold": {
+    "oldGlyphs": 104,
+    "newGlyphs": 154,
+    "oldMappings": 103,
+    "newMappings": 153,
+    "bytes": 64736,
+    "legacyGlyfBytes": 22152,
+    "maxPoints": 426,
+    "missingLegacy": []
+  },
+  "Broken": {
+    "oldGlyphs": 104,
+    "newGlyphs": 154,
+    "oldMappings": 103,
+    "newMappings": 153,
+    "bytes": 111780,
+    "legacyGlyfBytes": 32528,
+    "maxPoints": 879,
+    "missingLegacy": []
+  }
+}
