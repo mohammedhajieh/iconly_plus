@@ -1,0 +1,28 @@
+name: Pre-publish Pub Points audit
+
+on:
+  push:
+    branches: ['feature/extended-icons']
+    paths:
+      - '.github/workflows/pub-points-audit.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  pana:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1513fdbd8d303645c455e099bac2f5f44a4e24b0
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter --version
+      - run: dart pub global activate pana
+      - name: Calculate Pub Points without publishing
+        run: dart pub global run pana --flutter-sdk "$(dirname "$(dirname "$(command -v flutter)")")" .
+      - name: Validate publish archive without uploading
+        if: always()
+        run: flutter pub publish --dry-run
